@@ -18,7 +18,7 @@ The description of the PR should contain the following headings and correspondin
 ```
 <img width="783" alt="screen shot 2018-02-03 at 6 45 23 am" src="https://user-images.githubusercontent.com/22524619/35763495-e22cdeae-08ad-11e8-868d-69c1319398fc.png">
 
-**PR Etiquette
+**PR Etiquette**
 ***
 
 It is our belief that PR reviews should not negatively impact a team's ability to deliver features. PRs that take too much time to get reviewed can hinder on a team's progress. As such, we practice the following behaviours when raising PRs:
