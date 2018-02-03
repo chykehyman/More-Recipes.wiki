@@ -4,8 +4,10 @@ The PR title should be named using the following format:
 
 `#[STORY_ID] [Story description]`
 
+
 **PR Description Template**
 ***
+
 The description of the PR should contain the following headings and corresponding content in Markdown format.
 ```
  #### What does this PR do?
